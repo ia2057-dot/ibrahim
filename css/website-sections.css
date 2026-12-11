@@ -1,0 +1,644 @@
+/* Extracted content section styles from diabetes-website */
+:root {
+  --accent: #f59e0b;
+  --warn-bg: #fef3c7;
+  --info-bg: #dbeafe;
+  --dark: #0f172a;
+  --text: #1e293b;
+  --muted: #64748b;
+  --bg: #ffffff;
+  --bg-alt: #f0fdfa;
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+/* =========================================================
+   ترويسة الصفحات الداخلية
+   ========================================================= */
+.page-hero {
+  padding: 56px 0;
+  background: linear-gradient(180deg, #f0fdfa 0%, #ffffff 100%);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.page-hero h1 {
+  font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+  font-weight: 900;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.page-hero p {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.crumbs {
+  margin-bottom: 16px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.crumbs span {
+  margin-inline: 6px;
+}
+
+/* =========================================================
+   السيكشنات العامة
+   ========================================================= */
+.section {
+  padding: 80px 0;
+}
+
+.section-alt {
+  background: var(--bg-alt);
+}
+
+.section-head {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 52px;
+}
+
+.section-tag {
+  display: inline-block;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.section-head h2 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  color: var(--dark);
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.section-head p {
+  color: var(--muted);
+}
+
+/* ---------- الكروت ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  padding: 34px 28px;
+  text-align: center;
+  transition: var(--transition);
+  display: block;
+  color: var(--text);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow);
+  border-color: #99f6e4;
+}
+
+.card-featured {
+  border: 2px solid var(--primary);
+  background: linear-gradient(180deg, #f0fdfa, #fff);
+}
+
+.card-link {
+  cursor: pointer;
+}
+
+.card-go {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.card-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+  background: #ccfbf1;
+  border-radius: 20px;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-align: right;
+}
+
+/* =========================================================
+   التعريف + جهاز قياس السكر (الرئيسية)
+   ========================================================= */
+.def-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 44px;
+}
+
+.def-text p {
+  color: var(--text);
+  margin-bottom: 16px;
+}
+
+.check-list {
+  margin-top: 18px;
+}
+
+.check-list li {
+  padding: 6px 0;
+  font-weight: 600;
+}
+
+.def-visual {
+  text-align: center;
+}
+
+.glucose-meter {
+  width: min(300px, 100%);
+  margin-inline: auto;
+  background: var(--dark);
+  border-radius: 28px;
+  padding: 30px 24px;
+  box-shadow: var(--shadow);
+  rotate: 3deg;
+  transition: var(--transition);
+}
+
+.glucose-meter:hover {
+  rotate: 0deg;
+}
+
+.meter-screen {
+  background: #134e4a;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.meter-label {
+  color: #99f6e4;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.meter-value {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #2dd4bf;
+  line-height: 1.2;
+}
+
+.meter-unit {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.meter-note {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* =========================================================
+   الخطوات (صفحة عن المرض)
+   ========================================================= */
+.steps {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.step {
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  margin-bottom: 16px;
+  transition: var(--transition);
+}
+
+.step:hover {
+  box-shadow: var(--shadow);
+  transform: translateX(-4px);
+}
+
+.step-num {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 900;
+  border-radius: 16px;
+}
+
+.step h3 {
+  color: var(--dark);
+  font-size: 1.15rem;
+  margin-bottom: 4px;
+}
+
+.step p {
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+/* =========================================================
+   الأعراض
+   ========================================================= */
+.symptom-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.symptom {
+  padding: 18px 16px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.98rem;
+  transition: var(--transition);
+}
+
+.symptom:hover {
+  border-color: var(--primary);
+  color: var(--primary-dark);
+  transform: translateY(-4px);
+}
+
+/* =========================================================
+   صناديق التنبيه
+   ========================================================= */
+.alert {
+  padding: 18px 24px;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 1rem;
+  border-inline-start: 5px solid;
+  margin-bottom: 24px;
+}
+
+.alert-danger {
+  background: var(--danger-bg);
+  border-color: var(--danger);
+  color: #7f1d1d;
+}
+
+.alert-warn {
+  background: var(--warn-bg);
+  border-color: var(--accent);
+  color: #78350f;
+}
+
+.alert-info {
+  background: var(--info-bg);
+  border-color: #3b82f6;
+  color: #1e3a8a;
+}
+
+/* تنبيه تعليمي في آخر كل صفحة */
+.doc-note {
+  margin: 20px auto 50px;
+  padding: 18px 24px;
+  background: var(--warn-bg);
+  border: 1px dashed var(--accent);
+  border-radius: 14px;
+  color: #78350f;
+  font-weight: 600;
+}
+
+/* =========================================================
+   الجداول
+   ========================================================= */
+.table-wrap {
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px;
+}
+
+.data-table th {
+  background: var(--primary);
+  color: #fff;
+  padding: 14px 18px;
+  text-align: right;
+  font-size: 0.98rem;
+}
+
+.data-table td {
+  padding: 14px 18px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.98rem;
+  color: var(--text);
+}
+
+.data-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.data-table tbody tr:hover {
+  background: #f0fdfa;
+}
+
+.table-note {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 12px;
+}
+
+/* =========================================================
+   عمودين (ممنوع / مسموح + قاعدة 15)
+   ========================================================= */
+.two-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+}
+
+.food-box {
+  border-radius: var(--radius);
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+}
+
+.food-box h3 {
+  margin-bottom: 14px;
+  font-size: 1.2rem;
+  color: var(--dark);
+}
+
+.food-box ul li {
+  padding: 8px 0;
+  border-bottom: 1px dashed #e2e8f0;
+  font-weight: 600;
+  font-size: 0.97rem;
+}
+
+.food-box ul li:last-child {
+  border-bottom: none;
+}
+
+.food-avoid {
+  border-inline-start: 5px solid var(--danger);
+}
+
+.food-allow {
+  border-inline-start: 5px solid #16a34a;
+}
+
+/* =========================================================
+   شبكة النصائح (صفحة الأدوية)
+   ========================================================= */
+.tip-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.tip {
+  padding: 20px 18px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: var(--transition);
+}
+
+.tip:hover {
+  border-color: var(--primary);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+/* =========================================================
+   بروفايل المريض (صفحة الحالة)
+   ========================================================= */
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow);
+}
+
+.profile-avatar {
+  flex-shrink: 0;
+  width: 110px;
+  height: 110px;
+  display: grid;
+  place-items: center;
+  font-size: 3.4rem;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  border-radius: 50%;
+}
+
+.profile-info h2 {
+  color: var(--dark);
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.profile-info p {
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+.profile-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  padding: 5px 16px;
+  background: #ccfbf1;
+  color: var(--primary-dark);
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.tag-warn {
+  background: var(--warn-bg);
+  color: #92400e;
+}
+
+.tag-ok {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* =========================================================
+   الخط الزمني (جدول يوم المريض)
+   ========================================================= */
+.timeline {
+  position: relative;
+  max-width: 780px;
+  margin-inline: auto;
+  padding-inline-start: 30px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  bottom: 10px;
+  right: 0;
+  width: 4px;
+  background: linear-gradient(180deg, var(--primary), #5eead4);
+  border-radius: 4px;
+}
+
+.timeline-item {
+  position: relative;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin-bottom: 18px;
+  transition: var(--transition);
+}
+
+.timeline-item:hover {
+  box-shadow: var(--shadow);
+  transform: translateX(-4px);
+}
+
+/* النقطة على الخط */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  top: 34px;
+  right: -38px;
+  width: 16px;
+  height: 16px;
+  background: var(--accent);
+  border: 3px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.t-time {
+  display: inline-block;
+  background: var(--dark);
+  color: #2dd4bf;
+  padding: 4px 16px;
+  border-radius: 50px;
+  font-weight: 900;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.t-body h3 {
+  color: var(--dark);
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.t-body p {
+  color: var(--muted);
+  font-size: 0.97rem;
+}
+
+
+/* =========================================================
+   الريسبونسيف
+   ========================================================= */
+@media (max-width: 900px) {
+  .hero-wrap,
+  .def-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .symptom-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tip-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .two-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-art {
+    min-height: 300px;
+  }
+
+  .profile-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-tags {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  /* قائمة الموبايل */
+
+  /* الخط الزمني على الموبايل */
+  .timeline {
+    padding-inline-start: 22px;
+  }
+
+  .timeline::before {
+    right: -8px;
+  }
+
+  .timeline-item::before {
+    right: -28px;
+    width: 12px;
+    height: 12px;
+  }
+}
